@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="120"
+   height="120"
+   viewBox="0 0 120 120"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   sodipodi:docname="favicon.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#505050"
+     bordercolor="#ffffff"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="px"
+     showgrid="false"
+     inkscape:zoom="1.6282615"
+     inkscape:cx="-209.7329"
+     inkscape:cy="208.50459"
+     inkscape:window-width="1920"
+     inkscape:window-height="1128"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs2" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <circle
+       style="fill:#243842;stroke:#162434;stroke-width:8.15949;stroke-dasharray:none;fill-opacity:1;stroke-opacity:1"
+       id="path234"
+       cy="60"
+       cx="60"
+       r="55.920258" />
+    <text
+       xml:space="preserve"
+       style="font-weight:bold;font-size:138.448px;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans Bold';fill:#53a892;fill-opacity:1;stroke:#40885c;stroke-width:2;stroke-dasharray:none;stroke-opacity:1"
+       x="25.305534"
+       y="113.76057"
+       id="text952"
+       transform="scale(1.0549363,0.94792454)"><tspan
+         sodipodi:role="line"
+         id="tspan950"
+         x="25.305534"
+         y="113.76057"
+         style="stroke-width:2;stroke-dasharray:none;fill:#53a892;fill-opacity:1;stroke:#40885c;stroke-opacity:1">!</tspan></text>
+  </g>
+</svg>

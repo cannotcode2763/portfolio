@@ -1,0 +1,83 @@
+body {
+	background-color: #023436;
+	color: #EDEBE9;
+	font-family: arial;
+}
+
+h1 {
+	color: #EDEBE9;
+	font-family: arial;
+	font-size: 250%;
+	
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+h2 {
+	color: #E2E0DF;
+	font-family: arial;
+	font-size: 200%;
+}
+
+p {
+	color: #DADBC9;
+	font-family: arial;
+	font-size: 100%;
+}
+
+div {
+	width: 40%;
+	height: 210px;
+	margin: 15px 3% 15px 3%;
+	
+	padding: 0px 10px 10px 10px;
+	border-style: solid;
+	border-radius: 10px;
+	
+	float: left;
+}
+
+.spruce {
+	background-color: #037971;
+	border-color: #026961;
+}
+
+.paprika {
+	background-color: #CF5C36;
+	border-color: #C44C26;
+}
+
+.long {
+	width: 90%;
+	
+	background-color: #CF5C36;
+	border-color: #C44C26;
+}
+
+button {
+	width: auto;
+	height: auto + 10px;
+	margin: 15px 1% 15px 1%;
+	
+	padding: 5px 10px 5px 10px;
+	border-style: solid;
+	border-radius: 6px;
+	
+	float: left;
+}
+
+a {
+	color: #DADBC9;
+	font-family: arial;
+}
+
+a:link {
+	color: #DADBC9;
+	font-family: arial;
+}
+
+a:visited {
+	color: #DADBC9;
+	font-family: arial;
+}
